@@ -3,7 +3,7 @@
   "version": "1.0.2",
   "description": "AlgoVoi wallet adapter for @txnlab/use-wallet",
   "author": "AlgoVoi <support@algovoi.co.uk>",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "homepage": "https://github.com/chopmob-cloud/use-wallet-algovoi#readme",
   "repository": {
     "type": "git",
