@@ -71,3 +71,11 @@ npm run lint       # eslint
 ## License
 
 [MIT](./LICENSE) © AlgoVoi
+
+## Related
+
+<!-- related:begin -->
+- [`AlgoVoi`](https://github.com/chopmob-cloud/AlgoVoi): the Manifest V3 Web3 wallet extension, with x402, MPP, AP2 and A2A support built in
+- [`algovoi-multi-chain-wallet-auth`](https://github.com/chopmob-cloud/algovoi-multi-chain-wallet-auth): multi-chain wallet authentication primitives
+- [`algovoi-platform`](https://github.com/chopmob-cloud/algovoi-platform): the payment rails and verifiable compliance estate
+<!-- related:end -->
