@@ -75,7 +75,14 @@ npm run lint       # eslint
 ## Related
 
 <!-- related:begin -->
+Part of the AlgoVoi **algorand** category — [browse the algorand category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Aalgorand).
+
 - [`AlgoVoi`](https://github.com/chopmob-cloud/AlgoVoi): the Manifest V3 Web3 wallet extension, with x402, MPP, AP2 and A2A support built in
 - [`algovoi-multi-chain-wallet-auth`](https://github.com/chopmob-cloud/algovoi-multi-chain-wallet-auth): multi-chain wallet authentication primitives
 - [`algovoi-platform`](https://github.com/chopmob-cloud/algovoi-platform): the payment rails and verifiable compliance estate
+- [`avm-ac2`](https://github.com/chopmob-cloud/avm-ac2): AC2 consent bound to an avm-mesh settlement: proof of who authorised a transaction, on Algorand and Voi
+- [`avm-algo-voi-bridge`](https://github.com/chopmob-cloud/avm-algo-voi-bridge): Algorand to VOI Mainnet Bridge
+- [`avm-algovoi-falcon`](https://github.com/chopmob-cloud/avm-algovoi-falcon): Falcon-1024 (FIPS 206) keys and Algorand post-quantum accounts
+- [`avm-effectproof`](https://github.com/chopmob-cloud/avm-effectproof): Application-effect proofs for Algorand and Voi
+- [`avm-hbar-bridge-relayer`](https://github.com/chopmob-cloud/avm-hbar-bridge-relayer): Algorand ↔ Hedera treasury-model bridge relayer
 <!-- related:end -->
